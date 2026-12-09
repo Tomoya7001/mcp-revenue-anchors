@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "anchored_at": "2026-12-09T06:00:41.545Z",
+  "date": "2026-12-09",
+  "ledgers": [
+    {
+      "ledger": "subsidy",
+      "head_hash": "964dba1f5456690581c811b9f8e0a8d213edf507fcca9f9dad0cf74eda000307",
+      "item_count": 749
+    },
+    {
+      "ledger": "pubcom",
+      "head_hash": "b3e83b398c1a37499e1009dceefaac5e516add66fec41dd38a10d089092d4f03",
+      "item_count": 1611
+    },
+    {
+      "ledger": "grant",
+      "head_hash": "c78a108cbc73b28aa0da1ad0b684c64bf1293b49a474e3f2aa9a22c390d16896",
+      "item_count": 51
+    },
+    {
+      "ledger": "bid",
+      "head_hash": "e765bf07dbc7755e662385a3372b448939bfde263c627d352876287bccf50ddc",
+      "item_count": 18079
+    },
+    {
+      "ledger": "sanction",
+      "head_hash": "35d57c7f6864b4b6897a77063d69ec37274c936d55d344b7b940e2b9719f49f9",
+      "item_count": 2821
+    },
+    {
+      "ledger": "license",
+      "head_hash": "bbce345892434de9d5220fa045899a4bb02bfb874ddad401a37cf413f26df4aa",
+      "item_count": 3515
+    },
+    {
+      "ledger": "recall",
+      "head_hash": "ece8b638cc48cfa92c97b1c38fcfe3722674daf7876419fd8d6ba30766c68b38",
+      "item_count": 953
+    },
+    {
+      "ledger": "pharma",
+      "head_hash": "ad92ef2e30f72798fa65821f3bedaa59b0710ee1f9a5864ff23d8165004e748f",
+      "item_count": 13128
+    },
+    {
+      "ledger": "ordinance",
+      "head_hash": "04e5cbcce85575400b87379b2921fe8857867fa3b190865cb8fa1dda98ae49b8",
+      "item_count": 12008
+    },
+    {
+      "ledger": "realestate",
+      "head_hash": "7bc93aee76fcbbee0b831e46764e70725c6db852d2bbb3a9c6d1c134fa4f08a8",
+      "item_count": 277593
+    },
+    {
+      "ledger": "tos",
+      "head_hash": "684b2b5af189dec2b6a92f1f20cebccb800b14121154861cbe643c71d508faf4",
+      "item_count": 21
+    },
+    {
+      "ledger": "landprice",
+      "head_hash": "9c2c766316bc09ea59fb26df7b85613b9dc3adeaf18acccf4f83592cabd4621f",
+      "item_count": 25565
+    }
+  ]
+}
